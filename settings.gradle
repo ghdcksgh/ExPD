@@ -1,0 +1,19 @@
+//core game code modules
+include ':SPD-classes'
+include ':core'
+
+//platform modules
+//Extract Pixel Dungeon: android and ios are left out for now. The project folder path has non-ASCII
+// characters (the Android plugin refuses it) and there is no Android SDK here; only desktop is built.
+include ':android'
+//include ':ios'
+include ':desktop'
+
+//service modules
+include ':services'
+    //updates
+    include ':services:updates:debugUpdates'
+    include ':services:updates:githubUpdates'
+    //news
+    include ':services:news:debugNews'
+    include ':services:news:shatteredNews'

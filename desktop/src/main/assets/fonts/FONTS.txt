@@ -1,0 +1,2 @@
+neodgm.ttf (Neo둥근모 1.530, https://github.com/neodgm/neodgm) - SIL Open Font License 1.1
+galmuri11.ttf (Galmuri11 2.39.4, https://github.com/quiple/galmuri) - SIL Open Font License 1.1

@@ -1,0 +1,273 @@
+colours	$62665F	%4FB865	(8F9581	)444A3D	*484B47	015151A	1F0BE74	2B97B3A	3868A84	4A9B098	58F9683	66C7363	74A4F45	833372F	93A3A42	:323431	;242624	<C4CAD4	>98A0AE	?4F271B	A5A5A5E	B424246	C2E2E33	D1F1F24	L3E7F9E	MCC8A66	Q544832	T4A2A1A	U683C23	V8A5532	WAD7445	YCDBE86	[757C68	]5D6354	_818A9B	aA4ABB8	b6B7282	c484D5C	d2D303B	e6E6E74	f4E4E52	gF2D27A	hA27A2A	iDDF3FA	j9A9AA0	k7C7C83	l8CC9E0	mA3603F	n763F2A	o4F271B	p7E838F	q786747	rE2503F	sC6B28A	tA08B65	u3F7F55	v7FC98A	xB8703F	yF6EBBE	zA0A8B6	{DCC592	}B29A66
+part	comp9	0	0	1	aba	bdb	ccc	ddd
+part	noveske	0	0	1	..bb	bbcc	ccdc	..dd
+part	hider9	0	0	0	bbbb	dcdd
+part	sf3p	0	0	0	abbbb	cDDDD
+part	dtk1	0	0	1	.bbbb.	bDcDcc	.dddd.
+part	rem_choke	0	0	0	bbbaa	cdcdc
+part	brake51	0	0	1	.bbbb.	bDcDcc	cDcDcc	.dddd.
+part	osprey9	0	0	1	.bbbbbbbbbb.	bcdcdccccccc	ccdcdccccccc	.dddddddddd.
+part	omega45	0	0	1	.bbbbbbbb.	bccbdbdbdc	cccdcdcdcc	.dddddddd.
+part	pbs4	0	0	1	..bbbb....	bdccccdbbb	cdccccdccc	..dddd....
+part	pbs1	0	0	1	bb..........	bcdbbbbbbbb.	ccdccccccccc	dd.ddddddddd
+part	rc2	0	0	1	.ssssssss.	qtttttttts	QqqqqqqqqQ	.QQQQQQQQ.
+part	sdn6	0	0	1	.bbbbbbbbbbb.	bdddccccccccc	cdddccccccccc	.ddddddddddd.
+part	salvo12	0	0	1	.bbbbbbbbbb.	bcdccdccdccc	ccdccdccdccc	.dddddddddd.
+part	rmr	1	2	2	..ee	.f1C	eBBB
+part	pk06	1	3	3	.ee...	fl.CC.	BBBBBB	.DDDD.
+part	romeo5	1	3	4	.eeee.	CfffBl	CBBBBL	.DDDD.	..AB..
+part	compm4	1	3	4	.eeeee.	Cfffffl	CBBBBBL	.DDDDD.	..AAB..
+part	eotech	1	4	4	eeee....	fBBl....	fBBleeee	CBBLfBBB	DDDDDDDD
+part	monstrum2	1	4	5	..ee....	eeeeeeee	CfffffBl	CBBBBBCL	.DDDDDD.	.AABBBB.
+part	prism3	1	4	5	...ee....	Ceeeeeee.	CfffffffB	CBBBBBBBl	.DDDDDDDL	..AABBB..
+part	acog4	1	5	5	....eee...	eeeeeeeeee	CfffffffBl	CBBBBBBBCL	.DDDDDDDD.	..AAABBB..
+part	pso1	1	8	5	.......bb.......	CC.bbbbbbb..bbbb	DCbbccccccbbcccl	DDccdddddccccccL	...d.ccc....ddd.	.....dcd........	....ccccc.......
+part	razor6	1	7	5	......tt.......	ssDs.ttt.sssss.	ttDtttttttttttl	qqDqqqqqqqqqqqL	QQ.Q.qqq.QQQQQ.	...CC...CC.....
+part	mark4	1	8	5	......eB........	eee...eB....eeee	fffeeeffeeeefffl	BBBBBBBBBBBBBBBL	DDD...CC....DDDD	....CC..CC......
+part	nspu	1	7	5	...((((.......	..((((((((((((	fC[[[[[[[[[[[v	BC]]]]]]]]]]]u	DC))))))))))).	...CCCCCC.....
+part	rk1	2	1	0	BBCC	.AC.	.BC.	.AC.	.BC.	.CD.
+part	goliaf	2	2	0	BBBBB	.ABC.	.ABC.	.ABC.	.BCD.
+part	bgv	2	1	0	BBCC	ABCD	ABCD	BCDD
+part	afg	2	3	0	BBBBBBBC	AC~ACDCD	ACAC....	CCC.....
+part	se5	2	3	0	BBBBC	.ABC.	ABC..	ABC..	BC...
+part	shift	2	3	0	BBBBC	.A~B.	A~B..	A~B..	BC...
+part	aksfold	3	14	1	b	bbbbbbbbbbbbbbb	bc~~~~~~~~~cccc	bc~~~~~~ccc	bc~~~ccc	bcccc	dd
+part	ctr	3	12	1	fBAAAAAAA....	fCBBBBBBBeeee	fCCCCCCCCCCCC	fCCCCCCC.....	fCDDCC.......	BC.DC........	BCCC.........	DDD..........
+part	uas	3	14	1	..AAAAAA	fABBBBBBAAAABBB	fBB~~~~BBBBCCCC	fBB~~~BBC	fBBBBBCC	fCCCCC	DD
+part	supercell	3	1	0	fC	fC	fC	fC	fC	fC	fC
+part	tbl	4	0	0	BBB	CCL
+part	xc1	4	0	0	eeee	BBBy	DDCY
+part	m600	4	0	0	eeeeef	BBBBey	DDDDCY
+part	baldr	4	0	0	eeef	BBBy	CCCY	DD%
+part	peq15	4	0	0	eeee	BBCr	DDDD
+part	x400	4	0	0	eeef	BBBy	CCCY	DDr.
+part	mk7	4	0	0	.eeeeee	fBBCeeB	CBBCByy	DCCDByY	...DDDD
+part	hybrid46	0	0	1	.bbbbbbbbbb.	bccccdcccccc	cccccdcccccc	.dddddddddd.
+part	okp7	1	3	5	...eee	...fBl	...fBL	eeeBBB	BBBBBC	.DDDD.
+part	kac	2	2	0	BBBBB	.ABC.	.DCD.	.ABC.	.DCD.	.BCD.
+part	sopmod	3	14	1	..eeeeeeeeee	fABBBBBBBBBBBBB	fBACCCCCCBBCCCC	fBBDDDDDDBCD	fBBBBBBBCD	fCB~~~CD	fCCCCCD	DDDDD
+part	limbsaver	3	2	0	BC	fBC	fDC	fBC	fDC	fBC	fDC	fBC	DDD
+part	klesch2u	4	0	0	eeee	fBBBeeB	CBBCBBy	DCCDCBy	...DDDD
+part	vortex	0	0	0	abbbbb	cDcDcD
+part	hider12	0	0	0	bbbab	dDcDc	cdddd
+part	pt1	3	14	1	fAAAAAAAA......	fBBBBBBBBAAAAbb	fC~~~~~CCBBBBcc	fC~~~~CC	fC~~CC	fCCC	CDD
+part	moe	3	12	1	eeeeeeeeee...	fBBBBBBBBBAAA	fBBBBBBBBCBBB	fBBCDDDDC	fBBC~~BC	fBBC~BC	fBBBBC	CCCDD
+part	glr17	3	14	1	Aee	ABBAAAAAAAAAAee	ABBBBBBBBBBBBBB	ABC~~~~~CCC..CC	ABC~~~CC	ABCCCC	ABC	CD
+part	rk3	6	2	0	..eBBC	..ABBC	..ABBC	.ABBBC	.ADDDC	.ABBBC	ABBBC.	BCCCD.
+part	agr47	6	2	0	..eBBC	..ADDC	..ABBC	.ADDDC	.ABBBC	.ADDDC	ABBBC.	CCCCD.
+part	moegrip	6	3	0	...eBBC	...ABBC	...ABBC	..ABBC.	..ABBC.	.ABBC..	ABBBC..	BCCCD..
+part	hogue	6	3	0	...eBBC	...ABBC	...BBCC	..ABBC.	..BBCC.	.ABBC..	BBBCC..	CCCCD..
+part	stark	6	2	0	.eABBC.	..ABBBC	..ABBC.	.ABBBC.	.ABBBC.	.ABBBC.	ABBBC..	BCCCD..
+gun	p365	2	1	15	2	6	0	-99	0	-99	0	-99	0	-99	0
+.grip	0	5	.AABC	.AABC	.AABC	AAABC	DDDDD	ABCD.
+.body	0	0	.C...........C.	eeeeeeeeeeeeeee	fCfCffppppffCfC	CCCCCAACCCACCCC	CAAAAAAAAAABC..	.....B~j~~~#...	.....B~k~~#....	......####.....
+gun	glock17	2	1	18	2	6	0	-99	0	14	5	1	6	-99	0
+.grip	0	5	...AABC	...AABC	..AAABC	..AAABC	.AAABC.	.AAABC.	DDDDDC.	ABBCD..
+.body	1	0	.C.............C.	eeeeeeeeeeeeeeeee	fCfCffffppppfffff	CCCCCCAACCCACCCCC	CAAAAAAAAAAAABBC.	......B~j~~~#....	......B~k~~#.....	.......####......
+=mag1	mag	-1	12	.ABBCD	.ABBCD	.ABBCD	.ACCCD	ABBCD.	ABBCD.	CCCCDD
++pach	grip	1	7	.CCCC	.....	CCCC.
+gun	mp5	3	2	45	4	26	1	34	7	37	7	13	4	-99	0
+.stock	0	3	AAA............	ABBeeeeeeeeeeee	ABBCCCCCCCCCCCC	ABB............	ABB............	ABB............	ABC............	CCC............	.C.............
+.grip	16	9	..ABBC	..ABBC	..ABBC	.ABBC.	.ABBC.	ABBBC.	ABBCC.	.CCD..
+.body	14	0	....ef......................	...effB.....................	Aeeeeeeeeeeeeeeeeeeeeeeeeeee	ffffffppppppffff............	ffffffDDDDDDffff............	BBBBBBBBBBBBBBBB............	BDDDDDDDDDDDDDDDD...........	CBBpBBBBBBDBBBDC............	CCCCCCCCCCCCBBBBB...........	........~j~~CCCCC...........	........~k~~................	........~~~#................	........###.................
+.guard	30	3	AAAAAAAAAAAA	BBBBBBBBBBBB	CCCCCCCCCCCC	.DDDDDDDDDD.
+.muzzle	38	-1	.ee.....	e~~A....	e~~A....	eeAB....	AfBC....	AfBCbbdb	BBCDccdc
+=mag0	mag	27	9	bccd...	dddd...	bccd...	bccd...	.bccd..	.bccd..	.bccd..	..bccd.	..bccd.	...bccd	...bddd	...ddd.
+=mag1	mag	27	9	abcd.	cddd.	.bbc.	aaaac	aaaaa	bbbcb	bbbcb	cccdc	cccdc	cccdc	ddddd	.ddd.
++rail	body	20	2	ACACACACACACA
+=tl99	guard	30	3	eeeeeeeeeeee	DADADADADADA	BBBBBBBBBBBB	CCCCCCCCCCCC	.CCDCCDCCDCC
+gun	mp133	4	1	62	0	-99	0	43	5	51	4	14	2	18	5
+.stock	0	1	..................WW	...........WWWWWWWVV	.WWWWWWWWWWVVVWWVVVU	cVVVVVVVVVVVVVVVVUU.	cVVVVVVVVVVVVVVVV...	cVVVVVVVVVVUUUUUU...	cVVVVVVUUUUU........	cVVVVUUUU...........	cVVUUUU.............	cUUUU...............	cUU.................
+.body	19	-1	.........................................b.	.baaaaaaaaacbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb	bbbbbpppppbdcccccccccccccccccccccccccdccccc	cccccdddddccccccccc...........dbbbbbbabbbb.	ddddddddddddddddddd...........dddddddbdddd.	..~z~~d....................................	..~_~~.....................................	..####.....................................
+.guard	38	2	WWWWWWWWWWW	VVUVUVUVUVU	.UUUUUUUUU.
+gun	sks	4	1	61	2	24	0	38	7	47	5	14	4	16	7
+.stock	0	3	.................W	WWWWWWWWWWWWW...WV	cVVVVVVVVVVVVWWWVU	cVVVVVVVVVVVVVVUU.	cVVVVVVVVVVVUUU...	cVVVUUUUUUUU......	cUUUUUU...........	cUUU..............
+.mag	26	6	bbbbbc	.cccd.
+.body	17	0	..............cbbb.........................b.	bbbbbbdaaaaaaaccbcc........bbbbbbcc........b.	ccccccdccccabccccc.........ddddddcbbbbbbbbbbb	............................cbbbbbbbbbbbbbbbc	...........................dddddddddddddd....	.............................................	..~z~~.......................................	..~_~~.......................................	..####.......................................
+.guard	18	1	..................WWWWWWWW.	.................UVVVVVVVU.	WWWWWWWWWWWWWWWWWWWWWWWWWWV	VVVVVVVVVVVVVUUUUUUUUUUUUU.	UUUUUUUUUUUUU..............
++rail	body	18	1	ACACACACACACA
+=chassis	stock	0	2	ADeeeeeeee...................................	ADfffffffffAAAAAAeeeeeeeeeeeeeeeeeeeeeeeeeeee	ADBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBDDBBDDBBDDBB	ADBBBBBBBBBCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.	ADCCCCCCCC......CCC...............CCDCCDCCDC.	ADBB~~~......................................	ADBB~........................................	ADBB.........................................	ADCC.........................................	ADDD.........................................
+=chassis	grip	14	7	..eBBC	..ABBC	..ABBC	.ABBBC	.ADDDC	.ABBBC	ABBBC.	BCCCD.
+=chassis	guard	35	1	.WWWWWWWW	UVVVVVVVU
+gun	m9a3	2	1	20	1	6	0	-99	0	13	5	-99	0	-99	0
+.grip	1	5	.stqQ	.stqQ	.stqQ	sttqQ	sttqQ	stqQ.	QQQQQ	ABBC.
+.body	1	0	..B.............B..	.stssssbbbbbbbsssbb	CtCttqtqtttttttttcc	.qtqqqqCCqqqCqqqq..	qttttttttqqqqqq....	.....q~{~~~#.......	.....q~}~~#........	......####.........
+=pach	grip	1	5	.stqQ	.ABCD	.CCCD	ABBCD	CCCCD	ABCD.	QQQQQ	ABBC.
+gun	m1911	2	1	20	1	7	0	-99	0	-99	0	-99	0	-99	0
+.grip	0	5	..cVUd	..cVUd	..WVUd	.cWVUd	.cVUd.	.cVUd.	ddddd.	bbcc..
+.body	1	0	...c............c.	b.bbbbbbbbbbbbbbbb	bcccdcdcdccaaaaccb	.dccdcdcdccccccccc	bccccccccbbcccddd.	.....c~<~~~#......	.....c~>~~#.......	......####........
++pach	grip	2	5	.CC	.BC	CCC	ABC	CC.	BC.
+gun	glock18	2	1	-99	0	6	0	-99	0	14	5	1	6	-99	0
+.grip	0	5	...AABC	...AABC	..AAABC	..AAABC	.AAABC.	.AAABC.	DDDDDC.	ABBCD..
+.body	1	0	.C.............C.	eeeeeeeeeeeDfDfDe	faffffffppppfffff	CCCCCCAACCCACCCCC	CAAAAAAAAAAAABBC.	......B~j~~~#....	......B~k~~#.....	.......####......
+=mag1	mag	-1	12	.ABBCD	.ABBCD	.ABBCD	.ACCCD	ABBCD.	ABBCD.	CCCCDD
++pach	grip	1	7	.CCCC	.....	CCCC.
+gun	ak74m	4	2	55	3	23	0	37	6	43	5	14	4	17	6
+.stock	0	3	AAAAAAAAAAAAAAA	BBBBBBBBBBBBBBB	BBBBBBDDDDDDDDB	BBBBBBDBBBCCCCC	BBBCCCCCCC.....	CCCCCCC........	CCC............
+.grip	15	6	..ABBC	..ABC.	..ABC.	.ABC..	.ABC..	.ABC..	ABBC..	BCCD..
+.body	15	0	................cbb...................b.	..bbaaaaaaabbbbbbbcc.......bbbbb......bc	.bbbbbbaaaaabbbbbccc.......cccccb.....bc	cccccccdddddccccc..........cbbbbbbbbbbbb	bbabbbbbbdccbcbcc..........dcccccccccccc	ddddddddddddddddd.......................	DD....~z~~..............................	......~_~~..............................	......~~~#..............................	......###...............................
+.guard	32	1	...AAAAAAA	...BBBBBBC	AAAAAAAAAA	DDDDDDBBBB	CCCCCCCCCD
+.muzzle	55	3	bbbdbb	cccdcc
+=mag0	mag	25	6	noooo..	Mmmno..	Mmmno..	Mmmno..	.Mmmno.	.Mmmno.	.Mmmno.	..Mmmno	..Mmmno	..Mm???	..n???.
+=mag1	mag	25	6	noooo....	Mmmno....	Mmmno....	Mmmno....	.Mmmno...	.Mmmno...	.Mmmno...	.Mmmno...	..Mmmno..	..Mmmno..	..Mmmno..	...Mmmno.	...Mmmno.	....Mmmno	....Mm???	....n???.
++rail	body	18	1	ACACACACACA
+=b10	guard	32	1	...bbbbbbb	...ccccccc	eeeeeeeeee	BDDBDDBDDB	CCCCCCCCCC	.CCDCCDCCD
++b30	guard	32	0	...e.e.e.e.e.e.	..........AAAAA	.....DD..DDBBDD	eeeeeeeeeeeeeee	B..BB.D..DDBBDD	.........CCCCCC	.CCDCCDCCDCCDCC
+=moeak	guard	32	1	...AAAAAAA	...BBBBBBB	eeeeeeeeee	BBDDDBDDDB	BBBBBBBBBB	.CCCCCCCC.	........C.
+gun	aks74u	4	2	43	3	19	0	34	6	39	5	13	4	16	6
+.stock	0	4	..bbbbbbbbbbbbb	bbb..........cc	bc........ccc..	bc.....cccc....	bc..cccc.......	bcccc..........	cdc............
+.grip	14	6	..ABBC	..ABC.	..ABC.	.ABC..	.ABC..	.ABC..	ABBC..	BCCD..
+.body	14	0	..........bb...b.........c...	..bbaaaaaaabbcbbc.......cbc..	.bbbbbbaaaaabbbbcc......cbc..	cccccccdddddcccc........bbbbb	bbabbbbbbdccbcbc........ccccc	dddddddddddddddd........d....	......~z~~...................	......~_~~...................	......~~~#...................	......###....................
+.guard	30	1	..WWWWWW	..VVVVVU	WWWWWWWW	VVVVVVVU	UUUUUUUT
+.muzzle	43	2	....b	bbbcb	cccdc	....d
+=mag0	mag	24	6	noooo..	Mmmno..	Mmmno..	Mmmno..	.Mmmno.	.Mmmno.	.Mmmno.	..Mmmno	..Mmmno	..Mm???	..n???.
+=mag1	mag	24	6	noooo....	Mmmno....	Mmmno....	Mmmno....	.Mmmno...	.Mmmno...	.Mmmno...	.Mmmno...	..Mmmno..	..Mmmno..	..Mmmno..	...Mmmno.	...Mmmno.	....Mmmno	....Mm???	....n???.
++rail	body	17	1	ACACACAC
+=b11	guard	30	1	..AAAAAA	..BBBBBB	eeeeeeee	BDDBDDBB	CCCCCCCC	.CCDCCDC
+=fold	stock	12	3	cc	bc	cd
+gun	akm	4	2	55	3	23	0	37	6	43	5	14	4	17	6
+.stock	0	3	..............W	cWWWWWWWWWWWWWV	cVVVVVVVVVVVVVV	cVVVVVVVVVVVUUU	cVVVVVVVVUUU...	cVVUUUUUU......	cUUUUU.........	cUU............
+.grip	15	6	UUWVVU	..WVU.	..WVU.	.WVU..	.WVU..	.WVU..	WVVU..	VUUT..
+.body	15	0	................cbb...................b.	..bbaaaaaaabbbbbbbcc.......bbbbb......bc	.bbbbbbaaaaabbbbbccc.......cccccb.....bc	cccccccdddddccccc..........cbbbbbbbbbbbb	bbabbbbbbdccbcbcc..........dcccccccccccc	ddddddddddddddddd.......................	......~z~~..............................	......~_~~..............................	......~~~#..............................	......###...............................
+.guard	32	1	...WWWWWWW	...VVVVVVU	WWWWWWWWWW	VVVVVVVVVU	UUUUUUUUUT
+.muzzle	55	3	bb.	ccc
+=mag0	mag	25	6	*::;;....	3$$*:....	3$$*:....	.3$$*;...	.3$$*:...	.3$$*:...	..3$$*;..	..3$$*:..	...3$$*;.	...3$$*:.	....3$;;;	....*;;;.
+=mag1	mag	25	6	*::;;.....	3$$*:.....	3$$*:.....	.3$$*;....	.3$$*:....	.3$$*:....	..3$$*;...	..3$$*:...	...3$$*;..	...3$$*:..	....3$$*;.	....3$$*:.	.....3$;;;	.....*;;;.
+=mag2	mag	25	6	*::;;..	3$$*:..	.*$$$;.	333333*	3333333	$*$$$*$	$*$$$*$	$*$$$*$	*:***:*	*:***:*	*:***:*	:;:::;:	:;:::;:	.;:::;.
++rail	body	18	1	ACACACACACA
+=b10	guard	32	1	...bbbbbbb	...ccccccc	eeeeeeeeee	BDDBDDBDDB	CCCCCCCCCC	.CCDCCDCCD
+=b30	guard	32	0	...e.e.e.e.e.e.	...AAAAAAAAAAAA	...BBDDBBDDBBDD	eeeeeeeeeeeeeee	BDDBBDDBBDDBBDD	CCCCCCCCCCCCCCC	.CCDCCDCCDCCDCC
+=moeak	guard	32	1	...AAAAAAA	...BBBBBBB	eeeeeeeeee	BBDDDBDDDB	BBBBBBBBBB	.CCCCCCCC.	........C.
+gun	m4a1	4	2	55	5	23	3	37	9	44	8	14	5	16	10
+.stock	0	5	AAAAAAAAAAAAA	BBBDDDDDDDDBB	BBBBBBBBBBBCC	CBBBBBBBBBB..	.BBBBBBCCCC..	.BBBBBCC.....	.BBBCCC......	.BBCCC.......	.CCC.........	.CC..........
+.grip	13	10	...ABBC	...ABBC	...ABC.	..ABBC.	..ABBCC	.ABBC..	ABBC...	BCCD...
+.body	13	0	.................................b.........	................................bb.........	................................~b.........	...e.e.e.e.e.e.e...............b~b.........	..ffffffffffffffff............b~~b.........	fpfffffffppppffffB............bbbbbbbbbbbb.	BBBBBBBBBDDDDBBBBB............ccccccccccccc	DDBBBpBBDBBpBBBABC............dddd.........	..AAAABAAAAAAAAAAD.........................	...CCCCCCCCABBBBC..........................	.......~j~~ABBBBC..........................	.......~k~~CCCCCC..........................	.......~~~#................................	.......###.................................
+.guard	31	4	eeeeeeeeeeee	BBCBBCBBCBBC	BBCBBCBBCBBC	CCDCCDCCDCCD	DDDDDDDDDDDD
+.muzzle	55	5	bbdbb	ccdcc
+=mag0	mag	24	12	dddddd.	bbcbcd.	bbcbcd.	bbcbcd.	bbcbcd.	bbcbcd.	bbcbcd.	.bbcbcd	.bbcbcd	.bbdddd	.ddddd.
+=mag1	mag	24	12	dddddd	bbcbcd	bbcbcd	bbcbcd	bbcbcd	dddddd
+=mag2	mag	24	12	BCCDDD.	eAABBC.	.BAAAB.	eeeeeeB	ABAAABA	ABAAABA	BCBBBCB	BCBBBCB	BCBBBCB	CDCCCDC	.DCCCD.
+=ris	guard	31	3	.e.e.e.e.e.e	AAAAAAAAAAAA	ffffffffffff	DADADADADADA	BBBBBBBBBBBB	CCCCCCCCCCCC	.CCDCCDCCDCC
+=ris2	guard	31	3	.s.s.s.s.s.s	ssssssssssss	tttttttttttt	tQQttQQttQQt	tttttttttttt	qqqqqqqqqqqq	.q.q.q.q.q.q
+=moesl	guard	31	4	eeeeeeeeeeee.	BBBBBBBBBBBB.	BBDDDBDDDBDDD	BBBBBBBBBBBB.	CCCCCCCCCCC..	..........C..
+gun	m870	4	1	60	0	26	-1	43	5	52	2	15	2	19	5
+.stock	0	1	..................AA	...........AAAAAAABB	.AAAAAAAAAABBBAABBBC	DBBBBBBBBBBBBBBBBCC.	DBBBBBBBBBBBBBBBB...	DBBBBBBBBBBCCCCCC...	DBBBBBBCCCCC........	DBBBBCCCC...........	DBBCCCC.............	DCCCC...............	DCC.................
+.body	20	-1	......................................b.	.baaaaaaaaacbbbbbbbbbbbbbbbbbbbbbbbbbbbb	bbbbbpppppbdcccccccccccccccccccccccccccc	cccccdddddccccccccc..........bb.........	ddddddddddddddddddd..........cd.........	..~z~~d.................................	..~_~~..................................	..####..................................
+.guard	38	2	eeeeeeeeeee	BBDBDBDBDBC	.CCCCCCCCCD
++rail	body	22	0	ACACACACAC
++pmoe	guard	37	2	e...........e	B.DBDBDBDBDBB	.C.........CC	...........C.
+=pr870	guard	38	2	AAAAAAAAAAA	DfDfDfDfDfD	CCCCCCCCCCC	.CCDCCDCCDC
+gun	mp153	4	1	62	0	-99	0	-99	0	47	2	-99	0	-99	0
+.stock	0	1	...............AA	.....AAAAAAAAAABB	DAAAABBBBBBBBBBBC	DBBBBBBBBBBBBBCC.	DBBBBBBBBCCCCC...	DBBBBCCCC........	DBCCCC...........	DCCC.............	DC...............
+.body	16	-1	............................................b.	.baaaaaaacbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb	bbbbppppadcccccccccccccccccccccccccccccccccccc	ccccdddddd..................bb................	dddddddddd..................cd................	..~z~~d.......................................	..~_~~........................................	..####........................................
+.guard	26	2	AAAAAAAAAAAAAAAAAA	BBBDDDDDDDDDBBBBBB	.DDDDDDDDDDDDDDDD.
+gun	saiga12	4	2	57	2	22	0	40	6	49	4	14	4	17	6
+.stock	0	3	AAAAAAAAAAAAAAA	BBBBBBBBBBBBBBB	BBBBBBDDDDDDDDB	BBBBBBDBBBCCCCC	BBBCCCCCCC.....	CCCCCCC........	CCC............
+.grip	15	6	..ABBC	..ABC.	..ABC.	.ABC..	.ABC..	.ABC..	ABBC..	BCCD..
+.body	15	0	..............................b...........	..bbaaaaaaabbbbbbb........................	.bbbbbbaaaaabbbbbc..............bbbbbbbbbb	cccccccdddddcccccc...............ccccccccc	bbabbbbbbdccbcbccd........................	dddddddddddddddddd........................	DD....~z~~................................	......~_~~................................	......~~~#................................	......###.................................
+.guard	32	1	AAAAAAAAAAAAAA..	BBBBBBBBBBBBBBB.	BBBBDCDCDCDCBBBB	CCCCCCCCCCCCCCCC	.DDDDDDDDDDDDDD.
+.muzzle	57	2	bbb	ccd
+=mag0	mag	25	6	BCDCDDDD.	eADABBCD.	eADABBCD.	eADABBCD.	eADABBCD.	.eADABBCD	.eADABBCD	.eADABBCD	.eADADDDD	.DDDDD...
+=mag1	mag	25	6	BCDCDDDD..	eADABBCD..	eADABBCD..	eADABBCD..	eADABBCD..	.eADABBCD.	.eADABBCD.	.eADABBCD.	.eADABBCD.	.eADABBCD.	.eADABBCD.	..eADABBCD	..eADABBCD	..eADADDDD	..eDDDD...
+=mag2	mag	25	6	BCCCDDDD.	eAAABBBC.	.BAAAAAB.	eeeeeeeeB	eeeeeeeee	ABAAAAABA	ABAAAAABA	ABAAAAABA	BCBBBBBCB	BCBBBBBCB	BCBBBBBCB	CDCCCCCDC	CDCCCCCDC	.DCCCCCD.
++rail	body	18	1	ACACACACACA
+=saigar	guard	32	0	.e.e.e.e.e.e....	AAAAAAAAAAAAAA..	fffffffffffffff.	BBDDBBDDBBDDBBDD	BBBBBBBBBBBBBBBB	CCCCCCCCCCCCCCCC	.CCDCCDCCDCCDCCD
+gun	m1a	5	2	66	2	33	1	46	7	58	5	20	4	22	7
+.stock	0	3	......................WWWW	WWWWWWWWWWWWWWWWWW...WVVVV	cVVVVVVVVVVVVVVVVVWWWVVVVV	cVVVVVVVVVVVVVVVVVVVVVVVUU	cVVVVVVVVVVVVVVVVVVVVVUU..	cVVVVVVVVVVVVVVVVVVVVU....	cVVVVVVVVVVVVUUUUUUUU.....	cVVVVVVVVVUUUUUUUUUU......	cVVVVVVUUUUUU.............	cVVVUUUUUU................	cUUUUUU...................	cUUU......................
+.body	25	0	..bb..................................b...	..bcb..............................bbbbc..	.bbbppppppbab......................cbbbbbb	bcccddddddcbc......................cccccc.	...................................cdddd..	...................................c......	..........................................	.~z~~.....................................	.~_~~.....................................	.~~~#.....................................	.###......................................
+.guard	26	1	............AAAAAAAAAAAAAAAAAAAAAA	............BBBBBBBBBBBBBBBBBBBBBB	WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW	VVVVVVVVVVVVVVVVVVVVVVVVVUUUUUUUUU	VVVVVVVVVVVVUUUUUUUUUUUUU.........	UUUUUUUUUUUU......................
+.muzzle	66	2	bdbdb	cdcdc
+=mag0	mag	31	6	bbcbcd	dddddd	bbcbcd	bbcbcd	bbcbcd	bbcbcd	cccddd
+=mag1	mag	31	6	bbcbcd	dddddd	bbcbcd	cccddd
++rail	body	28	2	ACACACACACA
+=chassis	stock	0	1	......................................AAAAAAAAAAAAAAAAAAAAAA	ADeeeeeeeeeeee........................BBBBBBBBBBBBBBBBBBBBBB	ADfffffffffffffAAAAAAeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee	ADBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB	ADBBBBBBBBBBBBBCCCCCCBBBBBBBBBBBBBBBBBDDBBDDBBDDBBDDBBDDBBBB	ADCCCCCCCCCCCC......CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..	ADBB~~~BBBB............................CCDCCDCCDCCDCCDCCD...	ADBB~BBBB...................................................	ADBBBBB.....................................................	ADCCC.......................................................	ADDD........................................................
+=chassis	grip	19	7	...eBBC	...ABBC	...ABBC	..ABBC.	..ABBC.	.ABBC..	ABBBC..	BCCCD..
+=chassis	guard	0	0
+gun	sr25	5	2	71	5	27	3	48	8	58	8	16	6	21	11
+.stock	0	5	Deeeeeeeeeeeeee	DBBBBBBBBBBBBBB	DBBBBBBBBBBBBBB	DBBBBDDDDDDDDBC	DBBBBBBBCCCCCC.	DBBBBBBCCCCCCC.	DBBBBBCC.......	DBBBCCC........	DBBCCC.........	DCCC...........	.CC............
+.grip	18	11	...ABBC	...ABBC	...ABC.	..ABBC.	..ABBCC	.ABBC..	ABBC...	BCCD...
+.body	15	3	....e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.....	..AAAAAAAAAAAAAAAAAAA...................................	ffffffffffpppppffffff...............................bbbb	fpffffffffDDDDDffffff...............................cccc	BBBBBBBpBBBDBBpBBBBBB...................................	DDCAAAAAAAAAAAAAAAAAA...................................	...BBBBBBBBBBBBBBBBBC...................................	.....BBBBBBBBBBBBBBBC...................................	..........~j~~BBBBBBC...................................	..........~k~~CCCCCCC...................................	..........~~~#..........................................	..........###...........................................
+.guard	36	4	Ceeeeeeeeeeeeeeeeeeeeeeeeeeeeee	CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA	CAAADDAADDAADDAADDAADDAADDAADDA	CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC
+.muzzle	71	5	bbdbb	ccdcc
+=mag0	mag	29	12	3$*$**:	*:;:;;;	3$*$**:	3$*$**:	3$*$**:	3$*$**:	3$*$**:	*:::;;;
+=mag1	mag	29	12	3$*$**:	*:;:;;;	3$*$**:	3$*$**:	3$*$**:	*:::;;;
+gun	svds	5	1	73	3	28	0	47	6	57	5	15	4	18	6
+.stock	0	2	......AAAAAA.....	AA....CCCCCC.....	ABAbbbbbbbbbbbbb.	ABB...........cbb	ABB.........bbb..	ABB.......bbb....	ABB....bbb.......	ABB..bbb.........	ACCbbb...........	.CC..............
+.grip	17	6	.ABBC	.ABBC	.ABC.	.ABC.	ABBC.	ABBC.	BCCD.
+.body	16	0	.....................cbb...............................b.	..bbaaaaaaaabbbbbbbbb...................bcb............bc	.bbbbbbbaaaaaabbbbbbb...................cccbbb.........bc	ccccccccddddddccccccc...................bbbbbbbbbbbbbbbbb	ccabbbbbbdccccccccbcc...................dddddddddddddddcc	ddddddddddddddddddddd....................................	......~~z~~..............................................	......~~_~~..............................................	......~~~~#..............................................	......####...............................................
+.guard	37	1	eeeeeeeeeeeeeeeeeee	AAAAAAAAAAAAAAAAAAA	BBBBDDBBDDBBDDBBDDB	CCCCCCCCCCCCCCCCCCC	DDDDDDDDDDDDDDD....
+.muzzle	73	3	bdb	cdc
+=mag0	mag	28	6	*:;:;:;	3$*$*$:	3$*$*$:	3$*$*$:	3$*$*$:	3$*::::	:::::..
+=mag1	mag	28	6	*:;:;:;	3$*$*$:	3$*$*$:	3$*$*$:	3$*$*$:	3$*$*$:	3$*$*$:	3$*$*$:	3$*$*$:	.3$*$*$	.3$*:::	.::::..
++rail	body	22	1	ACACACACACACA
+=sag	guard	37	0	.e.e.e.e.e.e.e.e.e.	AAAAAAAAAAAAAAAAAAA	fffffffffffffffffff	BBDDBBDDBBDDBBDDBBB	BBBBBBBBBBBBBBBBBBB	CCCCCCCCCCCCCCCCCCC	.CCDCCDCCDCCDCCDCCD
+=fold	stock	14	3	cc	bc	cd
++fold	body	17	2	...................A.	bbbbbbbbbbbbbbbbbbbAC	dddddddd.ddddddddddAC	...................AC	...................CD
+gun	m700	5	1	66	0	30	0	42	5	49	4	18	3	20	5
+.stock	0	1	........................44	......................44((	D444444444444444....44((((	D(((((((((((((((4444(([[[[	D(((((((((((((((((((([....	D((((((((((((((((((((.....	D((((((((([[[[[[(((([.....	D(((((([[[[[[[[[[[[[......	D((([[[[[[........[.......	D[[[[[[...................	DD[[......................
+.body	22	0	.bbbbaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb	bccccccccccccccccccccccccccccccccccccccccccc	.cab........................................	..cd........................................	............................................	.~<~~.......................................	.~>~~.......................................	.####.......................................
+.guard	26	2	444444444444444444444444444(	(((((((((([[[[[[[[[[[[[[[[[.	[[[[[[[[[[..................
+.muzzle	66	0	db	dc
+=mag0	mag	27	4	ABCBCD	ABCBCD	ABCBCD	CCCDDD
+=mag1	mag	27	4	ABCBCD	ABCBCD	ABCBCD	ABCBCD	ABCBCD	ABCBCD	ABCBCD	ABCBCD	CCCDDD
+=chassis	stock	0	1	ADeeeeeeeeee...........................................	ADfffffffffffAAAAAAeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee	ADBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBDDBBDDBBDDBBDDBBBB	ADBBBBBBBBBBBCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..	ADCCCCCCCCCC..........................CCDCCDCCDCCDCC...	ADBB~~~BB..............................................	ADBB~BB................................................	ADBBB..................................................	ADCC...................................................	ADDD...................................................
+=chassis	grip	17	5	...eBBC	...ABBC	...ABBC	..ABBC.	..ABBC.	.ABBC..	ABBBC..	BCCCD..
+=chassis	guard	0	0
+=chfold	stock	16	2	Acbeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee	BcdBBBBBBBBBBBBBBBBBBDDBBDDBBDDBBDDBBBB	CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..	......................CCDCCDCCDCCDCC...
+gun	mosin	5	1	76	1	28	0	-99	0	-99	0	20	4	19	6
+.stock	0	2	....................WWWW.	..................WWVVVV.	....WWWWWWWWWWWWWWVVVVVV.	WWWWVVVVVVVVVVVVVVVVUUUUU	VVVVVVVVVVVVVVVVVUUU.....	VVVVVVVVVTTVVVUUU........	UVVVVVVVUUUUUU...........	.VVVVUUUUUU..............	.UUUUUUU.................	.UUUU....................
+.mag	25	5	bbbbbbb	bccccc.	cddd...
+.body	20	0	................cbbbbb...............................b..	bbbbbbaaaaabbbbbcccccc.a....................a.....bbbbbb	ccccdddabddddddd.......c............TT......c.....ccccc.	.......................c....................c...........	........................................................	........................................................	.~z~~...................................................	.~_~~...................................................	.####...................................................
+.guard	24	1	..................WWWWWWWWWWWWWWWWWWWWWWWWWWWW	............VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV	WWWWWWWWWWWWWWWWWVVUUUUUUUUUUUUUUUUUUUUUUUUUUU	UUUUUUUUUUUUUUUUU.............................
++rail	body	22	1	ACACACACACACA
+=chassis	stock	0	2	ADeeeeeeeeeeee..................................	ADfffffffffffffAAAAAAeeeeeeeeeeeeeeeeeeeeeeeeeee	ADBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBDDBBDDBBDDBB	ADBBBBBBBBBBBBBCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..	ADCCCCCCCCCCCC..................................	ADBB~~~BBBB.....................................	ADBB~BBBB.......................................	ADBBBBB.........................................	ADCCC...........................................	ADDD............................................
+=chassis	grip	16	6	...eBBC	...ABBC	...BBCC	..ABBC.	..BBCC.	.ABBC..	BBBCC..	CCCCD..
+=chassis	guard	42	1	eeeeeebbbbbbbbbbbbbbbbbbbbbb	BBBBBBcccccccccccccccccccccc
+gun	sv98	5	1	64	1	30	0	-99	0	-99	0	-99	0	-99	0
+.stock	0	2	........................A	....AAAAAAAAAAAAAAAAAAAAB	DAADDDDDDDDDDDDBAABBBBBBB	DBBDBBBBBBBBBBBBBBBBBBBBB	DBBDBBBBBBBBBBBB~~~BBBBBC	DBBDBBDDDDDDBBBB~~~BBCCC.	DBBDBBBBBBBBBCCC~~BBB....	DBBDBBDDDDDDCCCCCBBBB....	DCCDCCCCCCCCC...CCCCC....	.CCCCC...........CCCC....
+.body	22	1	.bbbbaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb	ccccccccccccccccccdddccdddccdddccdddcccccc	..........................................	..........................c...............	..........................................	.~z~~.....................................	.~_~~.....................................	.####.....................................
+.guard	25	3	AAAAAAAAAAAAAAAAAAAAAAB	BBBDDDDDDBBBDDDDDDBBBBC	BBBBBBBBBBBBBCCCCCCCCC.	CCCCCCCCCCCCC..........
+.muzzle	64	0	.bb...	cabbbb	cccccd
+.extra	24	2	ab	bc
+=mag0	mag	28	7	dddddd	bbcccd	bbc...
++rail	body	24	1	ACACACACACACA
+mag	ak74_45	1	3	0	0	PHARTUW0	10
+mag	akm_40	1	3	136	0	PHARTUW0	12
+mag	saiga_10	1	3	272	0	PSMFAVDR0	16
+mag	mp5_50	2	2	0	49	PHARTUW0	26
+mag	akm_75	2	2	0	82	PHARTUW0	27
+mag	saiga_20	2	2	0	115	PSMFAVDR0	28
+mag	stanag_60	2	2	0	148	PHARTUW0	29
+mag	glock_33	1	2	264	148	PHARTUW0	3
+mag	mp5_30	1	2	0	181	PHARTUW0	8
+mag	ak74_30	1	2	136	181	PHARTUW0	9
+mag	akm_30	1	2	272	181	PHARTUW0	11
+mag	stanag_30	1	2	0	214	PHARTUW0	13
+mag	saiga_5	1	2	136	214	PSMFAVDR0	15
+mag	m1a_20	1	2	289	214	PHARTUW0	17
+mag	sr25_20	1	2	0	247	PHARTUW0	19
+mag	svds_20	1	2	136	247	PHARTUW0	22
+mag	m700_10	1	2	272	247	PHARTUW0	24
+mag	p365_10	1	1	0	280	PHARTUW0	0
+mag	p365_15	1	1	136	280	PHARTUW0	1
+mag	glock_17	1	1	272	280	PHARTUW0	2
+mag	m9a3_17	1	1	0	297	PHARTUW0	4
+mag	m9a3_20	1	1	136	297	PHARTUW0	5
+mag	m1911_7	1	1	272	297	PHARTUW0	6
+mag	m1911_11	1	1	0	314	PHARTUW0	7
+mag	stanag_20	1	1	136	314	PHARTUW0	14
+mag	m1a_10	1	1	272	314	PHARTUW0	18
+mag	sr25_10	1	1	0	331	PHARTUW0	20
+mag	svds_10	1	1	136	331	PHARTUW0	21
+mag	m700_5	1	1	272	331	PHARTUW0	23
+mag	sv98_10	1	1	0	348	PHARTUW0	25
+tall	glock18	1
+tall	glock17	1
+tall	akm	2
+tall	aks74u	1
+tall	akm	1
+tall	saiga12	1
+tall	saiga12	2
+tall	svds	1
+tall	ak74m	1
+tall	m700	1
